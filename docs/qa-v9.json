@@ -1,0 +1,261 @@
+{
+  "desktop_pl": {
+    "overflow": 0,
+    "empty_i18n": 0,
+    "lang": "pl",
+    "title": "CSN — nowoczesne systemy wejściowe",
+    "nav": [
+      {
+        "text": "Strona główna",
+        "height": 25.09,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Produkty",
+        "height": 25.09,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Dla projektantów",
+        "height": 25.09,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Wiedza",
+        "height": 25.09,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "O firmie",
+        "height": 25.09,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Kontakt",
+        "height": 25.09,
+        "whiteSpace": "nowrap"
+      }
+    ],
+    "menu_display": "none",
+    "nav_display": "flex",
+    "quick_class": "quick-actions",
+    "quick_opacity": "1",
+    "hero_height": 915.234375,
+    "forms": 1,
+    "console_errors": []
+  },
+  "desktop_en": {
+    "overflow": 0,
+    "empty_i18n": 0,
+    "lang": "en",
+    "title": "CSN — modern entrance systems",
+    "nav": [
+      {
+        "text": "Home",
+        "height": 25.09,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Products",
+        "height": 25.09,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "For architects",
+        "height": 25.09,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Knowledge",
+        "height": 25.09,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "About",
+        "height": 25.09,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Contact",
+        "height": 25.09,
+        "whiteSpace": "nowrap"
+      }
+    ],
+    "menu_display": "none",
+    "nav_display": "flex",
+    "quick_class": "quick-actions",
+    "quick_opacity": "1",
+    "hero_height": 1008.21875,
+    "forms": 1,
+    "console_errors": []
+  },
+  "tablet_pl": {
+    "overflow": 0,
+    "empty_i18n": 0,
+    "lang": "pl",
+    "title": "CSN — nowoczesne systemy wejściowe",
+    "nav": [
+      {
+        "text": "Strona główna",
+        "height": 0,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Produkty",
+        "height": 0,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Dla projektantów",
+        "height": 0,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Wiedza",
+        "height": 0,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "O firmie",
+        "height": 0,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Kontakt",
+        "height": 0,
+        "whiteSpace": "nowrap"
+      }
+    ],
+    "menu_display": "flex",
+    "nav_display": "none",
+    "quick_class": "quick-actions",
+    "quick_opacity": "1",
+    "hero_height": 886.5,
+    "forms": 1,
+    "console_errors": []
+  },
+  "mobile_pl": {
+    "overflow": 0,
+    "empty_i18n": 0,
+    "lang": "pl",
+    "title": "CSN — nowoczesne systemy wejściowe",
+    "nav": [
+      {
+        "text": "Strona główna",
+        "height": 0,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Produkty",
+        "height": 0,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Dla projektantów",
+        "height": 0,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Wiedza",
+        "height": 0,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "O firmie",
+        "height": 0,
+        "whiteSpace": "nowrap"
+      },
+      {
+        "text": "Kontakt",
+        "height": 0,
+        "whiteSpace": "nowrap"
+      }
+    ],
+    "menu_display": "flex",
+    "nav_display": "none",
+    "quick_class": "quick-actions is-hero-hidden",
+    "quick_opacity": "0",
+    "hero_height": 747.078125,
+    "forms": 1,
+    "quick_after_hero": {
+      "className": "quick-actions",
+      "opacity": "0.96814",
+      "visibility": "visible"
+    },
+    "console_errors": []
+  },
+  "smoke": [
+    {
+      "page": "index.html",
+      "title": "CSN — nowoczesne systemy wejściowe",
+      "lang": "pl",
+      "overflow": 0,
+      "empty_i18n": 0,
+      "forms": 1,
+      "console_errors": []
+    },
+    {
+      "page": "products.html",
+      "title": "Produkty — CSN",
+      "lang": "pl",
+      "overflow": 0,
+      "empty_i18n": 0,
+      "forms": 0,
+      "console_errors": []
+    },
+    {
+      "page": "product-detail.html",
+      "title": "LUX 12 mm — CSN",
+      "lang": "pl",
+      "overflow": 0,
+      "empty_i18n": 0,
+      "forms": 1,
+      "console_errors": []
+    },
+    {
+      "page": "contact.html",
+      "title": "Kontakt — CSN",
+      "lang": "pl",
+      "overflow": 0,
+      "empty_i18n": 0,
+      "forms": 1,
+      "console_errors": []
+    },
+    {
+      "page": "knowledge.html",
+      "title": "Wiedza — CSN",
+      "lang": "pl",
+      "overflow": 0,
+      "empty_i18n": 0,
+      "forms": 0,
+      "console_errors": []
+    },
+    {
+      "page": "about.html",
+      "title": "O firmie — CSN",
+      "lang": "pl",
+      "overflow": 0,
+      "empty_i18n": 0,
+      "forms": 0,
+      "console_errors": []
+    },
+    {
+      "page": "architects.html",
+      "title": "Dla projektantów — CSN",
+      "lang": "pl",
+      "overflow": 0,
+      "empty_i18n": 0,
+      "forms": 0,
+      "console_errors": []
+    },
+    {
+      "page": "privacy.html",
+      "title": "Polityka prywatności — CSN",
+      "lang": "pl",
+      "overflow": 0,
+      "empty_i18n": 0,
+      "forms": 0,
+      "console_errors": []
+    }
+  ]
+}
